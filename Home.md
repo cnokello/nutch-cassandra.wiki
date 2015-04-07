@@ -16,4 +16,6 @@ For some reason, I find Nutch documentation a little scanty. But their user grou
 
 Apache Cassandra has documentation galore! You can start with the http://cassandra.apache.org or go to http://planetcassandra.org or http://datastax.com.
 
+After checking out this code, you may want to refer to setting up nutch from source distribution from the Nutch's installation page at https://wiki.apache.org/nutch/NutchTutorial.
+
 Happy web crawling:)
