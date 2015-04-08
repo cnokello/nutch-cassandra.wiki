@@ -18,4 +18,6 @@ Apache Cassandra has documentation galore! You can start with the http://cassand
 
 After checking out this code, you may want to refer to setting up nutch from source distribution from the Nutch's installation page at https://wiki.apache.org/nutch/NutchTutorial.
 
+Some version compatibility issues arise. As of this time, Nutch 2.3 works with Cassandra 2.0.2. Adding Solr into the mix; Solr 4.8.1. Check Nutch's website for this info. Don't take the advice for granted! You may run into hard to debug issues.
+
 Happy web crawling:)
